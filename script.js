@@ -1,32 +1,28 @@
-/* =========================================================
-   ДАТКАЙЫМДЫН КЫЗ УЗАТУУСУ — invitation logic
-   Change everything guest-facing right here in invitationData.
-   ========================================================= */
 
 const invitationData = {
-  brideName: "Даткайым",
-  eventTitle: "Даткайымдын кыз узатуусу",
+  brideName: "Адахан & Акмарал",
+  eventTitle: "Үйлөнүү той",
 
   // Countdown target — ISO date + time, 24h format
-  date: "2026-10-25",          // YYYY-MM-DD
-  time: "16:00",                // HH:MM
+  date: "2026-12-19",          // YYYY-MM-DD
+  time: "10:00",                // HH:MM
 
   // What guests see in the details section (edit freely, any format)
-  displayDate: "25-октябрь, 2026-жыл",
-  displayTime: "16:00",
+  displayDate: "19-декабрь, 2026-жыл",
+  displayTime: "10:00",
 
-  venue: "\u00abАк Бата\u00bb рестораны",
-  address: "Ош областы, Гүлчө шаары",
-  mapLink: "https://yandex.com/maps/org/177911665821/",
+  venue: "\u00abАк-Босого\u00bb айылы",
+  address: "Ош областы, Гүлчө шаары, Ак-босого айылы, Арал көчөсү 56",
+  mapLink: "https://share.google/02yciSe0jvo8eE5R6",
 
   music: "music.mp3",
 
   program: [
-    { time: "16:00", label: "Конокторду тосуп алуу" },
-    { time: "17:30", label: "Кыз узатуу аземи" },
-    { time: "19:30", label: "Тамактануу" },
-    { time: "20:30", label: "Каалоо-тилектер" },
-    { time: "21:30", label: "Музыкалык программа" },
+    { time: "10:00", label: "Конокторду тосуп алуу" },
+    { time: "12:30", label: "Кыз узатуу аземи" },
+    { time: "14:30", label: "Тамактануу" },
+    { time: "16:30", label: "Каалоо-тилектер" },
+    { time: "17:30", label: "Музыкалык программа" },
   ],
 };
 
